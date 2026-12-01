@@ -1,19 +1,39 @@
-# 🧪 Frontier LLM Reasoning Benchmark
+# LLM Evaluation Lab
 
-## 📌 Problem Statement
-As large language models (LLMs) become more advanced, their ability to perform complex logical reasoning and strictly follow negative constraints (e.g., "do not include explanations") remains inconsistent. This project provides a programmatic evaluation harness to objectively benchmark AI models against curated datasets.
+Maintained by Vivek Kumar Verma.
 
-## ⚙️ Methodology
-This project uses a custom Python evaluation script (`evaluator.py`) to grade AI outputs. Instead of manual verification, it automates the testing pipeline:
-1. **Data Ingestion:** Loads challenge prompts and ground-truth answers from a structured JSON dataset.
-2. **Execution:** Simulates LLM responses and routes them to category-specific evaluation functions.
-3. **Validation Rules:** Applies multiple grading logic such as:
-   - `exact_match`: For mathematical and chemical kinetics reasoning.
-   - `instruction_following`: Regex and string parsing to detect forbidden elements (like code comments).
+A Python project that checks predefined AI responses against
+expected answers and instruction-following rules.
 
-## 📊 Evaluation Criteria
-Models are scored on a strict Pass/Fail basis for each benchmark challenge. The final output generates a percentage-based reliability score, helping identify specific edge cases where the AI hallucinates or fails to follow instructions.
+## What it does
 
-## 🚀 How to Run
+- Loads test cases from dataset.json.
+- Checks reasoning answers against expected answers.
+- Checks whether code responses follow basic constraints.
+- Prints pass/fail results and an overall score.
+
+Currently uses mock responses, not a live AI model.
+
+## How to run
+
+Install Python 3, download this repository, and run this command
+from the folder containing evaluator.py and dataset.json:
+
 ```bash
 python evaluator.py
+```
+
+## Source attribution
+
+The initial code and dataset were copied from
+[Ricky Raushan’s LLM Reasoning Benchmark](https://github.com/raushanonig-stack/llm-reasoning-benchmark).
+
+The original MIT license and copyright notice are preserved
+in the LICENSE file.
+
+## My contributions
+
+- Set up this repository under my GitHub account.
+- Updated the README with usage instructions and attribution.
+
+No functional changes to the original evaluator have been made yet.
