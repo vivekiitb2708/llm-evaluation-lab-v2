@@ -36,4 +36,8 @@ in the LICENSE file.
 - Set up this repository under my GitHub account.
 - Updated the README with usage instructions and attribution.
 
-No functional changes to the original evaluator have been made yet.
+The original evaluator remains unchanged; the separate extension below adds functionality.
+
+## December 2026 extension
+
+AI-assisted extension: `benchmark_v2.py` generates 100 templated cases across five categories and scores supplied JSON responses using strict exact match. Reports include category counts and missing/mismatch reasons. The default run uses synthetic responses, not measured model performance. Export prompts with `python benchmark_v2.py --export-prompts --output prompts.json`; collect responses separately and run `python benchmark_v2.py --responses responses.json`. Eight unit tests are provided. No live API or code execution. The original source and license remain intact.
