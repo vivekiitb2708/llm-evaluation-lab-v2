@@ -1,5 +1,7 @@
 # LLM Evaluation Lab
 
+[![Python Tests](https://github.com/vivekiitb2708/llm-evaluation-lab-v2/actions/workflows/portfolio-tests.yml/badge.svg)](https://github.com/vivekiitb2708/llm-evaluation-lab-v2/actions/workflows/portfolio-tests.yml)
+
 Maintained by Vivek Kumar Verma.
 
 A Python project that checks predefined AI responses against
@@ -41,3 +43,8 @@ The original evaluator remains unchanged; the separate extension below adds func
 ## December 2026 extension
 
 AI-assisted extension: `benchmark_v2.py` generates 100 templated cases across five categories and scores supplied JSON responses using strict exact match. Reports include category counts and missing/mismatch reasons. The default run uses synthetic responses, not measured model performance. Export prompts with `python benchmark_v2.py --export-prompts --output prompts.json`; collect responses separately and run `python benchmark_v2.py --responses responses.json`. Eight unit tests are provided. No live API or code execution. The original source and license remain intact.
+
+
+## Continuous integration
+
+A successful GitHub Actions workflow run has been verified. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
